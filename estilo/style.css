@@ -52,7 +52,7 @@ header p{
     color: white;
     max-width: 600px; /*Sempre que colocamos uma largura em texto ele se torna um bloco, e só pode ser centralizando usando margem auto*/
     margin: auto;
-    padding-bottom: 20px;
+    padding-bottom: 50px;
     padding-left: 10px;
     padding-right: 10px;
     font-size: 1.2em;
